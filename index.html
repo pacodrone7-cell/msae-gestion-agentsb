@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Saveurs d'Afrique — Restaurant africain traditionnel à Niamey. Cuisine authentique, ambiance chaleureuse, réservation en ligne." />
+  <title>Saveurs d'Afrique — Restaurant Africain à Niamey</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <a href="#" class="nav-logo">
+
+      <span>BY MUNA </span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#ambiance">Notre histoire</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#reservation" class="nav-resa">Réserver</a></li>
+    </ul>
+    <div class="burger" id="burger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <img src="images/motif-africain.svg" alt="" class="hero-motif" aria-hidden="true" />
+    <div class="hero-content">
+      <div class="hero-badge">Cuisine Africaine Traditionnelle</div>
+      <h1>Les <em>saveurs</em><br>de notre terre</h1>
+      <p class="hero-desc">
+        Chaque plat raconte une histoire, chaque épice porte une mémoire.<br>
+        Venez vivre une expérience culinaire authentique au cœur de Niamey.
+      </p>
+      <div class="btn-groupe">
+        <button class="btn-primaire"
+          onclick="document.getElementById('reservation').scrollIntoView({behavior:'smooth'})">
+          Réserver une table
+        </button>
+        <button class="btn-secondaire" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+          Découvrir le menu
+        </button>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">défiler</div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section id="menu">
+    <div class="section">
+      <div class="section-titre">
+        <div class="filet">Notre menu</div>
+        <h2>Plats du moment</h2>
+        <p>Préparés chaque jour avec des ingrédients frais et locaux, dans le respect des recettes ancestrales.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn actif" data-tab="tous">Tous</button>
+        <button class="tab-btn" data-tab="riz">Riz &amp; Céréales</button>
+        <button class="tab-btn" data-tab="viande">Viandes</button>
+        <button class="tab-btn" data-tab="poisson">Poissons</button>
+        <button class="tab-btn" data-tab="dessert">Desserts</button>
+      </div>
+
+      <div class="menu-grid">
+
+        <article class="plat-card" data-categorie="riz">
+          <div class="plat-img-placeholder c1">
+            <span>🍲</span>
+            <span class="plat-badge">Signature</span>
+          </div>
+          <div class="plat-body">
+            <h3>Thiéboudienne</h3>
+            <p>Riz au poisson fumé, légumes du jardin, sauce tomate aux épices traditionnelles du terroir</p>
+            <div class="plat-footer">
+              <span class="prix">3 500 FCFA</span>
+              <button class="btn-cmd">Commander</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plat-card" data-categorie="viande">
+          <div class="plat-img-placeholder c2">
+            <span>🥘</span>
+            <span class="plat-badge">Populaire</span>
+          </div>
+          <div class="plat-body">
+            <h3>Poulet Yassa</h3>
+            <p>Poulet fermier mariné au citron et oignons caramélisés, servi avec riz blanc parfumé</p>
+            <div class="plat-footer">
+              <span class="prix">9 000 FCFA</span>
+              <button class="btn-cmd">Commander</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plat-card" data-categorie="viande">
+          <div class="plat-img-placeholder c3">
+            <span>🫕</span>
+          </div>
+          <div class="plat-body">
+            <h3>Mafé de bœuf</h3>
+            <p>Ragoût de bœuf tendre à la sauce d'arachide, ignames et patates douces mijotées</p>
+            <div class="plat-footer">
+              <span class="prix">3 200 FCFA</span>
+              <button class="btn-cmd">Commander</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plat-card" data-categorie="riz">
+          <div class="plat-img-placeholder" style="overflow: hidden; padding: 0;">
+            <img src="images/ii.png" alt="Riz Jollof" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <div class="plat-body">
+            <h3>Riz Jollof</h3>
+            <p>Riz aux tomates et épices, viande de mouton, poivrons multicolores grillés</p>
+            <div class="plat-footer">
+              <span class="prix">2 800 FCFA</span>
+              <button class="btn-cmd">Commander</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plat-card" data-categorie="poisson">
+          <div class="plat-img-placeholder c5">
+            <span>🐟</span>
+            <span class="plat-badge">Nouveau</span>
+          </div>
+          <div class="plat-body">
+            <h3>Capitaine grillé</h3>
+            <p>Capitaine du fleuve grillé au feu de bois, sauce gombo, accompagné de foufou maison</p>
+            <div class="plat-footer">
+              <span class="prix">4 000 FCFA</span>
+              <button class="btn-cmd">Commander</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plat-card" data-categorie="dessert">
+          <div class="plat-img-placeholder c6">
+            <span>🍮</span>
+          </div>
+          <div class="plat-body">
+            <h3>Thiakry sucré</h3>
+            <p>Couscous de mil au lait caillé, miel du pays et noix de coco râpée, servi frais</p>
+            <div class="plat-footer">
+              <span class="prix">1 200 FCFA</span>
+              <button class="btn-cmd">Commander</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AMBIANCE ===== -->
+  <section id="ambiance" class="ambiance-wrap">
+    <div class="ambiance-inner">
+      <div class="ambiance-text">
+        <div class="filet" style="color:#C4A882;--ocre:#C4A882">Notre histoire</div>
+        <h2>Une <em>passion</em><br>transmise de génération<br>en génération</h2>
+        <p>
+          Fondé il y a plus de 12 ans, Saveurs d'Afrique est né d'une passion familiale pour la cuisine
+          de nos mères et grands-mères. Chaque recette est un héritage, chaque épice un voyage.
+        </p>
+        <p>
+          Notre chef, formé dans les grandes familles de Niamey, perpétue les traditions culinaires
+          du Sahel avec des produits frais, locaux et de saison.
+        </p>
+        <div class="stats-grille">
+          <div class="stat-box">
+            <span class="stat-num">12+</span>
+            <div class="stat-label">Années d'expérience</div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">40</span>
+            <div class="stat-label">Places assises</div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">20+</span>
+            <div class="stat-label">Plats au menu</div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">★ 4.8</span>
+            <div class="stat-label">Note clients</div>
+          </div>
+        </div>
+      </div>
+      <div class="ambiance-photo-wrap">
+        <div class="ambiance-photo-placeholder">
+          <span style="position:relative;z-index:1;font-size:5rem;">🏺</span>
+        </div>
+        <!-- Pour utiliser une vraie photo, remplacez la ligne ci-dessus par :
+        <img src="images/restaurant.jpg" alt="Intérieur du restaurant Saveurs d'Afrique" /> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERIE ===== -->
+  <section id="galerie" class="galerie-wrap">
+    <div class="galerie-inner">
+      <div class="section-titre">
+        <div class="filet">Galerie</div>
+        <h2>Dans notre cuisine</h2>
+        <p>Des moments et des saveurs capturés au cœur de notre restaurant</p>
+      </div>
+      <div class="galerie-grid">
+        <div class="galerie-item">
+          <div class="galerie-placeholder g1">🍲</div>
+          <!-- <img src="images/galerie-1.jpg" alt="Thiéboudienne maison" /> -->
+        </div>
+        <div class="galerie-item">
+          <div class="galerie-placeholder g2">🥘</div>
+          <!-- <img src="images/galerie-2.jpg" alt="Poulet Yassa" /> -->
+        </div>
+        <div class="galerie-item">
+          <div class="galerie-placeholder g3">🌿</div>
+          <!-- <img src="images/galerie-3.jpg" alt="Épices et herbes" /> -->
+        </div>
+        <div class="galerie-item">
+          <div class="galerie-placeholder g4">🍽️</div>
+          <!-- <img src="images/galerie-4.jpg" alt="Table dressée" /> -->
+        </div>
+        <div class="galerie-item">
+          <div class="galerie-placeholder g5">👨‍🍳</div>
+          <!-- <img src="images/galerie-5.jpg" alt="Notre chef en action" /> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEMOIGNAGES ===== -->
+  <section id="avis" class="temoignages-wrap">
+    <div class="temoignages-inner">
+      <div class="section-titre">
+        <div class="filet">Témoignages</div>
+        <h2>Ce que disent nos clients</h2>
+        <p>Plus de 500 avis positifs, parce que chaque repas doit être un souvenir</p>
+      </div>
+      <div class="temo-grid">
+        <div class="temo-card">
+          <div class="etoiles">★★★★★</div>
+          <p class="temo-texte">
+            "Le meilleur Thiéboudienne que j'ai mangé depuis des années. On se croirait chez sa maman.
+            Le cadre est chaleureux et le service impeccable."
+          </p>
+          <div class="temo-auteur">
+            <div class="temo-avatar">AM</div>
+            <div>
+              <div class="temo-nom">Aminata Maïga</div>
+              <div class="temo-date">Mars 2025</div>
+            </div>
+          </div>
+        </div>
+        <div class="temo-card">
+          <div class="etoiles">★★★★★</div>
+          <p class="temo-texte">
+            "Une vraie découverte ! Le mafé est divin, les épices parfaitement dosées. Je recommande
+            vivement à tous ceux qui veulent goûter l'Afrique authentique."
+          </p>
+          <div class="temo-auteur">
+            <div class="temo-avatar" style="background:#4A6741">IB</div>
+            <div>
+              <div class="temo-nom">Ibrahim Boubacar</div>
+              <div class="temo-date">Janvier 2025</div>
+            </div>
+          </div>
+        </div>
+        <div class="temo-card">
+          <div class="etoiles">★★★★☆</div>
+          <p class="temo-texte">
+            "Excellent restaurant, ambiance familiale et très accueillante. Le capitaine grillé était
+            parfait. Je reviendrai certainement avec toute ma famille."
+          </p>
+          <div class="temo-auteur">
+            <div class="temo-avatar" style="background:#8B4513">FK</div>
+            <div>
+              <div class="temo-nom">Fatoumata Koné</div>
+              <div class="temo-date">Février 2025</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION ===== -->
+  <section id="reservation" class="resa-wrap">
+    <div class="resa-inner">
+      <div class="resa-grid">
+
+        <div class="resa-info">
+          <div class="filet">Contact &amp; Réservation</div>
+          <h2>Réservez votre <em>table</em></h2>
+          <p>Pour une occasion spéciale ou simplement un bon repas entre amis, nous vous attendons avec plaisir.
+            Réservation recommandée le week-end.</p>
+          <ul class="info-list">
+            <li>
+              <div class="info-icon">📍</div>
+              <div>
+                <strong>Adresse</strong>
+                Quartier Plateau, Avenue de l'Indépendance<br>Niamey, Niger
+              </div>
+            </li>
+            <li>
+              <div class="info-icon">📞</div>
+              <div>
+                <strong>Téléphone &amp; WhatsApp</strong>
+                +227 XX XX XX XX
+              </div>
+            </li>
+            <li>
+              <div class="info-icon">🕐</div>
+              <div>
+                <strong>Horaires d'ouverture</strong>
+                Lun – Sam : 11h30 – 15h00 &amp; 18h30 – 22h30<br>
+                Dimanche : 11h30 – 16h00 (service unique)
+              </div>
+            </li>
+            <li>
+              <div class="info-icon">✉️</div>
+              <div>
+                <strong>Email</strong>
+                contact@saveursafrique-niamey.com
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="resa-form">
+          <form id="form-resa" novalidate>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="resa-nom">Votre nom *</label>
+                <input type="text" id="resa-nom" name="nom" placeholder="Amadou Diallo" required />
+              </div>
+              <div class="form-group">
+                <label for="resa-tel">Téléphone *</label>
+                <input type="tel" id="resa-tel" name="telephone" placeholder="+227 XX XX XX XX" required />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="resa-date">Date *</label>
+                <input type="date" id="resa-date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="resa-heure">Heure *</label>
+                <select id="resa-heure" name="heure" required>
+                  <option value="">-- Choisir --</option>
+                  <option>11h30</option>
+                  <option>12h00</option>
+                  <option>12h30</option>
+                  <option>13h00</option>
+                  <option>13h30</option>
+                  <option>19h00</option>
+                  <option>19h30</option>
+                  <option>20h00</option>
+                  <option>20h30</option>
+                  <option>21h00</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="resa-pers">Nombre de personnes *</label>
+              <select id="resa-pers" name="personnes" required>
+                <option value="">-- Choisir --</option>
+                <option value="1">1 personne</option>
+                <option value="2">2 personnes</option>
+                <option value="3">3 personnes</option>
+                <option value="4">4 personnes</option>
+                <option value="5">5 personnes</option>
+                <option value="6">6 personnes</option>
+                <option value="7+">7+ personnes (groupe)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="resa-message">Message (optionnel)</label>
+              <textarea id="resa-message" name="message"
+                placeholder="Occasion spéciale, allergie, demande particulière..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Confirmer la réservation</button>
+          </form>
+
+          <div id="form-success" class="form-success">
+            <div style="font-size:3rem;margin-bottom:1rem;">✅</div>
+            <h3>Réservation confirmée !</h3>
+            <p style="color:#6B3A22;font-size:0.9rem;margin-top:0.5rem;">
+              Merci <strong class="resa-recap-nom"></strong> !<br>
+              Nous vous attendons le <strong class="resa-recap-date"></strong>
+              à <strong class="resa-recap-heure"></strong>
+              pour <strong class="resa-recap-pers"></strong>.
+            </p>
+            <p style="color:#A08060;font-size:0.8rem;margin-top:1rem;">
+              Un SMS de confirmation vous sera envoyé au numéro indiqué.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Saveurs d'Afrique</div>
+        <p>
+          Restaurant africain traditionnel au cœur de Niamey. Cuisine authentique,
+          ambiance familiale, produits frais et locaux depuis plus de 12 ans.
+        </p>
+        <div class="footer-social">
+          <div class="social-btn" title="Facebook">f</div>
+          <div class="social-btn" title="Instagram">in</div>
+          <div class="social-btn" title="WhatsApp">w</div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#menu">Notre menu</a></li>
+          <li><a href="#ambiance">Notre histoire</a></li>
+          <li><a href="#galerie">Galerie photos</a></li>
+          <li><a href="#avis">Témoignages</a></li>
+          <li><a href="#reservation">Réservation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li>📍 Quartier WADATA, Niamey</li>
+          <li>📞 +227 88 70 08 03</li>
+          <li>✉️ LAWANARI@GMAIL.com</li>
+          <li style="margin-top:0.5rem;">
+            <strong style="color:#D4B88A;font-size:0.8rem;">Horaires</strong><br>
+            Lun – Sam : 11h30 – 22h30<br>
+            Dimanche : 11h30 – 16h00
+          </li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider" />
+    <div class="footer-bottom">
+      <span>© 2026 Saveurs d'Afrique — Tous droits réservés</span>
+      <span>Fait avec ❤️ à Niamey, Niger</span>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
